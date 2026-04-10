@@ -1,0 +1,358 @@
+/* ============================================================
+   Data Science Team — Reveal.js Theme
+   Palette: #0D0D0D · #CC0000 · #FFFFFF · #AAAAAA · #1A1A1A
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+  --red:        #CC0000;
+  --red-bright: #FF1A1A;
+  --black:      #0D0D0D;
+  --surface:    #161616;
+  --surface2:   #1F1F1F;
+  --border:     #2A2A2A;
+  --grey-mid:   #555555;
+  --grey-light: #AAAAAA;
+  --white:      #FFFFFF;
+}
+
+/* ── Viewport & base ─────────────────────────────────────── */
+.reveal-viewport {
+  background-color: var(--black);
+  background-image:
+    radial-gradient(circle, #252525 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.reveal {
+  font-family: 'Inter', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: var(--grey-light);
+}
+
+/* Sections sit on transparent so dot-grid shows through */
+.reveal .slides section {
+  background: transparent;
+  box-sizing: border-box;
+}
+
+/* ── Headings ────────────────────────────────────────────── */
+.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+  font-family: 'Inter', sans-serif;
+  color: var(--white);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  line-height: 1.05;
+  margin: 0 0 0.35em;
+  text-shadow: none;
+}
+
+.reveal h1 { font-size: 2.8em; font-weight: 900; }
+.reveal h2 { font-size: 1.5em; font-weight: 700; }
+.reveal h3 {
+  font-size: 0.55em;
+  color: var(--red);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-family: 'JetBrains Mono', monospace;
+  margin-bottom: 0.6em;
+}
+
+/* ── Body text ───────────────────────────────────────────── */
+.reveal p {
+  color: var(--grey-light);
+  line-height: 1.75;
+  font-weight: 300;
+  margin: 0.4em 0;
+}
+
+/* Bullet list — dash style */
+.reveal ul, .reveal ol {
+  color: var(--grey-light);
+  line-height: 1.9;
+  font-weight: 300;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reveal li {
+  padding-left: 1.4em;
+  position: relative;
+  margin-bottom: 0.3em;
+}
+
+.reveal li::before {
+  content: '—';
+  color: var(--red);
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+}
+
+/* ── ① TITLE SLIDE ───────────────────────────────────────── */
+.reveal .slides section.title-slide {
+  text-align: left;
+  height: 100%;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Large red triangle — top-left corner */
+.title-slide::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  border-style: solid;
+  border-width: 220px 220px 0 0;
+  border-color: var(--red) transparent transparent transparent;
+  pointer-events: none;
+}
+
+/* Bottom footer strip */
+.title-slide::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 5px;
+  background: var(--red);
+}
+
+.title-badge {
+  display: inline-block;
+  background: var(--red);
+  color: var(--white);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.38em;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 0.35em 0.9em;
+  margin-bottom: 0.9em;
+}
+
+.title-slide h1 {
+  font-size: 2.6em;
+  font-weight: 900;
+  line-height: 1.0;
+  margin-bottom: 0.15em;
+  max-width: 78%;
+}
+
+.title-slide .subtitle {
+  font-size: 0.58em !important;
+  color: var(--grey-light) !important;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  margin-top: 0.2em;
+}
+
+.title-meta {
+  margin-top: 2em;
+  font-size: 0.42em;
+  color: var(--grey-mid);
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.08em;
+}
+
+.title-meta span {
+  color: var(--red);
+  margin: 0 0.5em;
+}
+
+/* ── ② SECTION DIVIDER SLIDE (red background) ────────────── */
+.reveal .slides section.section-slide {
+  text-align: left;
+}
+
+/* Huge faded section number behind the text */
+.section-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 6em;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.08);
+  line-height: 1;
+  margin: 0 0 -0.25em 0;
+  display: block;
+  letter-spacing: -0.04em;
+}
+
+.section-slide h2 {
+  font-size: 2.2em !important;
+  color: var(--white) !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.03em;
+}
+
+.section-slide p {
+  color: rgba(255, 255, 255, 0.65) !important;
+  font-size: 0.7em;
+  margin-top: 0.5em;
+}
+
+.section-slide h3 {
+  color: rgba(255, 255, 255, 0.55) !important;
+}
+
+/* ── ③ CONTENT SLIDE ─────────────────────────────────────── */
+.reveal .slides section.content-slide {
+  text-align: left;
+}
+
+/* Red top accent bar */
+.content-slide::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--red);
+}
+
+.content-slide h2 {
+  margin-top: 0.3em;
+}
+
+/* ── STAT BOXES ──────────────────────────────────────────── */
+.stats-row {
+  display: flex;
+  gap: 1.2em;
+  margin-top: 1em;
+}
+
+.stat-box {
+  flex: 1;
+  background: var(--surface);
+  border-top: 3px solid var(--red);
+  padding: 0.7em 0.8em 0.8em;
+  text-align: center;
+}
+
+.stat-box .stat-num {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.7em;
+  font-weight: 700;
+  color: var(--red);
+  line-height: 1.1;
+}
+
+.stat-box .stat-label {
+  display: block;
+  font-size: 0.38em;
+  color: var(--grey-light);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-top: 0.4em;
+}
+
+/* ── TWO-COLUMN ──────────────────────────────────────────── */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2em;
+  margin-top: 0.6em;
+}
+
+.two-col .col {
+  background: var(--surface);
+  border-top: 2px solid var(--border);
+  padding: 0.7em 0.9em;
+}
+
+.two-col .col h3 {
+  margin-bottom: 0.5em;
+}
+
+.two-col .col ul {
+  font-size: 0.68em;
+}
+
+/* ── TAG / BADGE ─────────────────────────────────────────── */
+.tag {
+  display: inline-block;
+  background: var(--red);
+  color: var(--white);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.38em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.25em 0.7em;
+  vertical-align: middle;
+}
+
+/* ── MUTED LABEL ─────────────────────────────────────────── */
+.muted {
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--grey-mid);
+  font-size: 0.42em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ── CLOSING SLIDE ───────────────────────────────────────── */
+.reveal .slides section.closing-slide {
+  text-align: left;
+}
+
+.closing-slide h1 {
+  font-size: 3.2em;
+  font-weight: 900;
+  color: var(--white) !important;
+  line-height: 1;
+}
+
+.closing-slide p {
+  color: rgba(255,255,255,0.65) !important;
+}
+
+.closing-slide .muted {
+  color: rgba(255,255,255,0.4) !important;
+}
+
+/* ── PROGRESS BAR ────────────────────────────────────────── */
+.reveal .progress {
+  background: #1A1A1A;
+  height: 4px;
+}
+.reveal .progress span {
+  background: var(--red);
+  transition: width 0.4s ease;
+}
+
+/* ── SLIDE NUMBERS ───────────────────────────────────────── */
+.reveal .slide-number {
+  background: transparent;
+  color: var(--red);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.48em;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  bottom: 18px;
+  right: 18px;
+}
+
+/* ── CONTROLS ────────────────────────────────────────────── */
+.reveal .controls { color: var(--red); }
+.reveal .controls .controls-arrow { opacity: 0.6; }
+.reveal .controls .controls-arrow:hover { opacity: 1; }
+
+/* ── STRONG / EM ─────────────────────────────────────────── */
+.reveal strong { color: var(--white); font-weight: 700; }
+.reveal em { color: var(--red); font-style: normal; font-weight: 600; }
+
+/* ── CODE ────────────────────────────────────────────────── */
+.reveal code {
+  font-family: 'JetBrains Mono', monospace;
+  background: var(--surface2);
+  color: var(--red-bright);
+  padding: 0.1em 0.35em;
+  border-radius: 2px;
+  font-size: 0.8em;
+}

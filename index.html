@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Science Team — Presentation</title>
+
+  <!-- Reveal.js layout only — no base colour theme -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+  <!-- Our full custom theme (owns all colours, fonts, components) -->
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- ①  TITLE SLIDE ─────────────────────────────────────── -->
+    <section class="title-slide" data-transition="slide">
+      <div class="title-badge">Data Science Team</div>
+      <h1>Presentation<br/>Title Here</h1>
+      <p class="subtitle">A one-line description of what this presentation covers</p>
+      <p class="title-meta">Presenter Name <span>·</span> April 2026</p>
+    </section>
+
+    <!-- ②  AGENDA ──────────────────────────────────────────── -->
+    <section class="content-slide" data-transition="slide">
+      <h2>Agenda</h2>
+      <ul>
+        <li>Background &amp; Context</li>
+        <li>Key Findings</li>
+        <li>Methodology</li>
+        <li>Results &amp; Insights</li>
+        <li>Recommendations</li>
+        <li>Next Steps</li>
+      </ul>
+    </section>
+
+    <!-- ③  CONTENT SLIDE ───────────────────────────────────── -->
+    <section class="content-slide" data-transition="slide">
+      <h2>Key Findings</h2>
+      <p>Lead with the most important insight. Keep each point concise
+         so the audience absorbs it at a glance.</p>
+      <ul>
+        <li>Finding one — bold statement, one line</li>
+        <li>Finding two — bold statement, one line</li>
+        <li>Finding three — bold statement, one line</li>
+      </ul>
+      <p class="muted" style="margin-top:1.2em;">
+        Source: Internal Data Warehouse &nbsp;·&nbsp; Q1 2026
+      </p>
+    </section>
+
+    <!-- ④  TWO-COLUMN ──────────────────────────────────────── -->
+    <section class="content-slide" data-transition="slide">
+      <h2>Methodology</h2>
+      <div class="two-col">
+        <div class="col">
+          <h3>Data &amp; Features</h3>
+          <ul>
+            <li>Data collection pipeline</li>
+            <li>Feature engineering steps</li>
+            <li>Handling missing values</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Model &amp; Validation</h3>
+          <ul>
+            <li>Train / test split: 80 / 20</li>
+            <li>Cross-validation: 5-fold</li>
+            <li>Primary metric: F1 Score</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤  RESULTS WITH STAT BOXES ─────────────────────────── -->
+    <section class="content-slide" data-transition="slide">
+      <h2>Results &amp; Insights</h2>
+      <p>Summarise the business impact in plain language.
+         Numbers should speak first.</p>
+
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-num">92%</span>
+          <span class="stat-label">Model Accuracy</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">3.4×</span>
+          <span class="stat-label">Uplift vs Baseline</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">–18%</span>
+          <span class="stat-label">Error Rate Reduction</span>
+        </div>
+      </div>
+
+      <p class="muted" style="margin-top:1em;">
+        <span class="tag">Note</span>
+        &nbsp; Replace stat boxes with your actual numbers
+      </p>
+    </section>
+
+    <!-- ⑥  RECOMMENDATIONS ──────────────────────────────────── -->
+    <section class="content-slide" data-transition="slide">
+      <h2>Recommendations</h2>
+      <ul>
+        <li><strong>Deploy</strong> — ship the model to production by end of Q2</li>
+        <li><strong>Monitor</strong> — set up drift detection on the feature pipeline</li>
+        <li><strong>Iterate</strong> — retrain quarterly with refreshed data</li>
+      </ul>
+    </section>
+
+    <!-- ⑨  CLOSING — red bg ─────────────────────────────────── -->
+    <section class="closing-slide"
+             data-transition="slide"
+             data-background-color="#CC0000">
+      <h3>Data Science Team</h3>
+      <h1>Thank You</h1>
+      <p>Questions &amp; Discussion</p>
+      <p class="muted" style="margin-top:1.5em;">presenter@company.com</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    history: true,
+
+    transition: 'slide',
+    transitionSpeed: 'default',
+    backgroundTransition: 'fade',
+
+    progress: true,
+    slideNumber: 'c/t',
+    controls: true,
+    controlsLayout: 'bottom-right',
+    center: false,
+
+    width: 1280,
+    height: 720,
+    margin: 0.07,
+    minScale: 0.2,
+    maxScale: 2.0,
+  });
+</script>
+</body>
+</html>
